@@ -183,8 +183,8 @@ On its first start, Synapse makes its signing key, `/var/lib/matrix-synapse/sign
 | `ssh_become` | bool | `false` | Run commands as root through sudo. Set it when `ssh_user` isn't root. |
 | `server_name` | string | Required | The domain in every user ID, such as `"example.com"` for `@alice:example.com`. **It can never change** once Synapse has started. |
 | `public_baseurl` | string | Required | URL clients reach Synapse at through your proxy, such as `"https://matrix.example.com/"`. |
-| `synapse_version` | string | `"v1.164.1"` | Tag of `ghcr.io/element-hq/synapse`. |
-| `image_digest` | string | The digest of `v1.164.1` | Digest of the image. Podman pulls by the digest, so set it whenever you change `synapse_version`. |
+| `synapse_version` | string | `"v1.167.1"` | Tag of `ghcr.io/element-hq/synapse`. |
+| `image_digest` | string | The digest of `v1.167.1` | Digest of the image. Podman pulls by the digest, so set it whenever you change `synapse_version`. |
 | `listen_address` | string | `"127.0.0.1"` | Address Synapse listens on. |
 | `listen_port` | number | `8008` | Port of the client and federation APIs, in plain HTTP. |
 | `postgres` | object | `null` | PostgreSQL to use, with optional `host` (`"127.0.0.1"`), `port` (`5432`), `database` (`"synapse"`) and `username` (`"synapse"`). The database must exist with C collation. When null, SQLite. |
@@ -198,7 +198,7 @@ On its first start, Synapse makes its signing key, `/var/lib/matrix-synapse/sign
 | Name | Description |
 | --- | --- |
 | `service` | The systemd service that runs Synapse, `matrix-synapse.service`. |
-| `image` | The image the hosts run, such as `ghcr.io/element-hq/synapse:v1.164.1`. |
+| `image` | The image the hosts run, such as `ghcr.io/element-hq/synapse:v1.167.1`. |
 | `local_url` | Where Synapse listens on each host, such as `http://127.0.0.1:8008`, for the proxy. |
 
 ## Requirements

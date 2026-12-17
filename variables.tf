@@ -35,12 +35,12 @@ variable "ssh_become" {
 
 variable "synapse_version" {
   type        = string
-  default     = "v1.164.1"
-  description = "Tag of the ghcr.io/element-hq/synapse image, such as \"v1.164.1\"."
+  default     = "v1.167.1"
+  description = "Tag of the ghcr.io/element-hq/synapse image, such as \"v1.167.1\"."
 
   validation {
     condition     = can(regex("^[A-Za-z0-9_][A-Za-z0-9_.-]*$", var.synapse_version))
-    error_message = "synapse_version must be an image tag, such as \"v1.164.1\"."
+    error_message = "synapse_version must be an image tag, such as \"v1.167.1\"."
   }
 }
 
@@ -157,7 +157,7 @@ variable "settings" {
 
 variable "image_digest" {
   type        = string
-  default     = "sha256:fa4aa980f279bcf26d4e7ecc2a2c9a701c73f2ebe8841da9bdcf3b2fdf693d75"
+  default     = "sha256:7349ce7195d8154b9aa1ba683cbae695d94b8eae172819bd3b372b94f2eb0550"
   description = "Digest of the image for synapse_version. Podman pulls by the digest, so change it with the version."
 
   validation {
